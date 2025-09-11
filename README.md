@@ -27,7 +27,6 @@ Turning data into clear, actionable insights through interactive dashboards and 
 - 📈 **Telecom Network KPIs Monitoring** – Performance tracking dashboards for VoIP, VoLTE, and IMS Core metrics.  
 - 🛒 **E-Commerce Sales Insights** – Data model and dashboards for product sales and customer activity.  
 
-*(Check my pinned repositories below for details)*  
 
 ---
 
