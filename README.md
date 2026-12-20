@@ -6,13 +6,13 @@ I build data pipelines and Power BI reports with Python and SQL. My work spans p
 
 ## Selected work
 
-### [Egyptian pharmaceutical data pipeline](https://github.com/elmenawyAhmed/Pharmaceutical-PowerBI-Dashboard)
+### [Egyptian Pharmaceutical ETL Pipeline](https://github.com/elmenawyAhmed/Egyptian-Pharmaceutical-ETL-Pipeline)
 
 **How can you make 5,000 drug registrations searchable without losing ingredients or merging distinct records?**
 
 I built a Python ETL pipeline to extract registration details from the Egyptian Drug Database, validate ingredient and company records with pandas, and load the results into a searchable Excel workbook. The source contained only **4,990 distinct product keys** for **5,000 registrations**. Using registration numbers preserved every record, including 29 formulations with more than five ingredients.
 
-[Explore the Python code](https://github.com/elmenawyAhmed/Pharmaceutical-PowerBI-Dashboard/tree/main/src) · [Preview the PDF](https://github.com/elmenawyAhmed/Pharmaceutical-PowerBI-Dashboard/blob/main/Pharma.pdf) · [Open the Power BI file](https://github.com/elmenawyAhmed/Pharmaceutical-PowerBI-Dashboard/blob/main/Pharma.pbix)
+[Explore the Python code](https://github.com/elmenawyAhmed/Egyptian-Pharmaceutical-ETL-Pipeline/tree/main/src) · [Preview the PDF](https://github.com/elmenawyAhmed/Egyptian-Pharmaceutical-ETL-Pipeline/blob/main/Pharma.pdf) · [Open the Power BI file](https://github.com/elmenawyAhmed/Egyptian-Pharmaceutical-ETL-Pipeline/blob/main/Pharma.pbix)
 
 ### [Predictive maintenance with IBM Maximo](https://github.com/elmenawyAhmed/Predictive_Maintenance)
 
