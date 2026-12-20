@@ -2,9 +2,17 @@
 
 **Data Analyst · Business Intelligence · IBM Maximo Reporting**
 
-I use SQL, Python and Power BI to answer operational questions, from which assets need attention in the next 30 days to when a coffee shop sees peak demand. My reporting experience spans maintenance, telecom performance and retail sales.
+I build data pipelines and Power BI reports with Python and SQL. My work spans pharmaceutical registration data, maintenance planning in IBM Maximo and telecom performance.
 
 ## Selected work
+
+### [Egyptian pharmaceutical data pipeline](https://github.com/elmenawyAhmed/Pharmaceutical-PowerBI-Dashboard)
+
+**How can you make 5,000 drug registrations searchable without losing ingredients or merging distinct records?**
+
+I built a Python ETL pipeline to extract registration details from the Egyptian Drug Database, validate ingredient and company records with pandas, and load the results into a searchable Excel workbook. The source contained only **4,990 distinct product keys** for **5,000 registrations**. Using registration numbers preserved every record, including 29 formulations with more than five ingredients.
+
+[Explore the Python code](https://github.com/elmenawyAhmed/Pharmaceutical-PowerBI-Dashboard/tree/main/src) · [Preview the PDF](https://github.com/elmenawyAhmed/Pharmaceutical-PowerBI-Dashboard/blob/main/Pharma.pdf) · [Open the Power BI file](https://github.com/elmenawyAhmed/Pharmaceutical-PowerBI-Dashboard/blob/main/Pharma.pbix)
 
 ### [Predictive maintenance with IBM Maximo](https://github.com/elmenawyAhmed/Predictive_Maintenance)
 
@@ -14,14 +22,6 @@ I use asset and work order history from IBM Maximo, stored in Db2, to build feat
 
 [Explore the Python notebook](https://github.com/elmenawyAhmed/Predictive_Maintenance/blob/HEAD/predictive_maintenance_v5.1.ipynb)
 
-### [Coffee sales dashboard](https://github.com/elmenawyAhmed/coffee-sales-dashboard)
-
-**When is the shop busiest, and which products drive sales?**
-
-I built an interactive Power BI report to compare sales by hour, day, product and payment method. A store manager can use the hourly view to plan shifts and the product breakdown to guide stocking decisions.
-
-[Preview the dashboard](https://github.com/elmenawyAhmed/coffee-sales-dashboard/blob/HEAD/dashboard_screenshot.jpg)
-
 ## Tools
 
 | Area | Tools |
@@ -29,6 +29,7 @@ I built an interactive Power BI report to compare sales by hour, day, product an
 | Reporting and visualization | Power BI, Excel, Matplotlib |
 | Databases and querying | SQL Server, Oracle, IBM Db2 |
 | Analysis and modeling | Python, pandas, XGBoost, Jupyter |
+| Data extraction and storage | Playwright, lxml, SQLite |
 | Asset management | IBM Maximo |
 
 ## Contact
