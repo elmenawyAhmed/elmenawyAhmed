@@ -13,9 +13,16 @@ I build Python and SQL pipelines, check data quality, and analyze operational da
 
 ```python
 ahmed = {
-    "engineering": ["web scraping", "ETL", "data validation"],
-    "analysis": ["SQL reporting", "predictive modeling", "dashboards"],
-    "domains": ["pharmaceuticals", "asset maintenance", "telecom"],
+    "role": "BI Developer | Data Engineering",
+    "languages": ["Python", "SQL"],
+    "engineering": ["ETL", "Web Scraping", "Data Integration", "Data Quality"],
+    "analytics": ["EDA", "KPI Analytics", "Predictive Modeling"],
+    "big_data": ["PySpark", "Hive"],
+    "visualization": ["Power BI", "Tableau", "BIRT"],
+    "enterprise": ["IBM Maximo", "IBM Db2"],
+    "domains": ["Telecom", "Asset Management", "Pharmaceuticals"],
+    "exploring": ["Microsoft Fabric", "Machine Learning"],
+    "passion": "Building data pipelines that power smarter decisions."
 }
 ```
 
